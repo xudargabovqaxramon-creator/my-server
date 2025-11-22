@@ -1,0 +1,26 @@
+[
+    {
+        "car name": "Cobalt",
+        "price": 12000,
+        "produced": 2018
+    },
+    {
+        "car name": "Jentra",
+        "price": 12400,
+        "produced": 2020
+    },
+    {
+        "car name": "Nexia 2",
+        "price": 10000,
+        "produced": 2014
+    },
+    {
+        "car name": "Tracker 2",
+        "price": 13000,
+        "produced": 2022
+    },
+    {
+        "name": "captiva",
+        "price": 111111
+    }
+]

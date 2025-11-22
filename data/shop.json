@@ -1,0 +1,23 @@
+[
+    {
+        "item": "kluch",
+        "price": 22,
+        "weight": "600g"
+    },
+    {
+        "item": "beton qorishmasi",
+        "price": 5,
+        "weight": "50 kg"
+    },
+    {
+        "item": "beton plita",
+        "length": " 6m",
+        "price": 200,
+        "weight": "3t"
+    },
+    {
+        "item": "ekskavator",
+        "price": 400,
+        "term": " 12 hours"
+    }
+]

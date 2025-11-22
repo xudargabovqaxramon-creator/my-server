@@ -1,0 +1,17 @@
+[
+    {
+        "name" : "acer",
+        "price": 1000,
+        "feature" : "multi color"
+    },
+    {
+        "name" : "HP",
+        "price": 1200,
+        "feature" : "dual starage"
+    },
+    {
+        "name" : "Lenovo",
+        "price": 1100,
+        "feature" : "intel core i7"
+    }
+]
